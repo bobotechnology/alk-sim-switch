@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AlkSimSwitch" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="colorOnPrimary">@color/on_accent</item>
+        <item name="colorSecondary">@color/accent</item>
+        <item name="colorOnSecondary">@color/on_accent</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="materialAlertDialogTheme">@style/ThemeOverlay.Alk.Dialog</item>
+    </style>
+
+    <style name="ThemeOverlay.Alk.Dialog" parent="ThemeOverlay.Material3.MaterialAlertDialog">
+        <item name="colorPrimary">@color/accent</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.Alk.DialogButton</item>
+        <item name="buttonBarNegativeButtonStyle">@style/Widget.Alk.DialogButton</item>
+    </style>
+
+    <style name="Widget.Alk.DialogButton" parent="Widget.Material3.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/accent</item>
+    </style>
+
+    <style name="Widget.Alk.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/btn_background</item>
+        <item name="android:textColor">@color/btn_text</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+
+    <style name="Widget.Alk.Button.Outlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="backgroundTint">@color/btn_outline_bg</item>
+        <item name="strokeColor">@color/btn_outline_stroke</item>
+        <item name="android:textColor">@color/btn_outline_text</item>
+        <item name="cornerRadius">14dp</item>
+    </style>
+</resources>

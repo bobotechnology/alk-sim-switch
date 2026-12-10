@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- SIM body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,28 h28 l12,12 v40 c0,3.3 -2.7,6 -6,6 H34 c-3.3,0 -6,-2.7 -6,-6 V34 c0,-3.3 2.7,-6 6,-6 z" />
+    <!-- cut corner shade -->
+    <path
+        android:fillColor="#D7ECE4"
+        android:pathData="M62,28 v12 h12 z" />
+    <!-- chip -->
+    <path
+        android:fillColor="#0B6E4F"
+        android:pathData="M42,48 h24 v18 H42 z" />
+    <path
+        android:fillColor="#3DDC97"
+        android:pathData="M42,54 h24 v2 H42 z" />
+    <path
+        android:fillColor="#3DDC97"
+        android:pathData="M52,48 v18 h2 V48 z" />
+</vector>

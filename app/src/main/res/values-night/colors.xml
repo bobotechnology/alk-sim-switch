@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FF0F171A</color>
+    <color name="surface">#FF1E292E</color>
+    <color name="ink">#FFE8EEF4</color>
+    <color name="muted">#FF9AA8B6</color>
+    <color name="accent">#FF4ADE80</color>
+    <color name="accent_pressed">#FF34D399</color>
+    <color name="accent_disabled">#FF3A5548</color>
+    <color name="btn_disabled_bg">#FF2A3440</color>
+    <color name="btn_disabled_text">#FFC5D0DB</color>
+    <color name="on_accent">#FF06281A</color>
+    <color name="on_accent_disabled">#FFC5D0DB</color>
+    <color name="log_bg">#FF070B10</color>
+    <color name="log_text">#FFD5DEE7</color>
+    <color name="ok">#FF4ADE80</color>
+    <color name="ok_soft">#FF143528</color>
+    <color name="err">#FFFF8A80</color>
+    <color name="err_soft">#FF3A1A1A</color>
+    <color name="warn_soft">#FF3A2E14</color>
+    <color name="idle_soft">#FF1E292E</color>
+    <color name="step_line">#FF2A3542</color>
+    <color name="wifi_ok_bg">#FF143528</color>
+    <color name="wifi_bad_bg">#FF3A1A1A</color>
+    <color name="wifi_check_bg">#FF1E292E</color>
+    <color name="outline_btn">#FF4ADE80</color>
+    <color name="outline_disabled_text">#FFA8B3BF</color>
+    <color name="outline_disabled_stroke">#FF7A8694</color>
+    <color name="progress_track">#FF24352C</color>
+    <color name="wait_soft">#FF1E292E</color>
+</resources>
